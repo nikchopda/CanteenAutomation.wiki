@@ -1,9 +1,5 @@
 # Requirements
 
-## Hardware Requirements
-
-## Software Requirements:
-
 ## Non-functional Requirements
 
 ### Safety: 
