@@ -1,4 +1,5 @@
 # PyCharm
+PyCharm is an integrated development environment (IDE) used in computer programming, specifically for the Python language. It is developed by the Czech company JetBrains. It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems (VCSes), and supports web development with Django as well as data science with Anaconda.
 
 ## Steps to set up PyCharm
 
@@ -28,4 +29,5 @@
 
 
 Referenced from: [https://www.tutorialspoint.com/pycharm/pycharm_installation.htm](https://www.tutorialspoint.com/pycharm/pycharm_installation.htm)
+
 More about PyCharm: [https://www.jetbrains.com/pycharm/download/#section=windows](https://www.jetbrains.com/pycharm/download/#section=windows)
