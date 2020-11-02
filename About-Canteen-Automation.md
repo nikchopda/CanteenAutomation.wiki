@@ -1,0 +1,5 @@
+# Project Description
+
+## Abstract
+
+Around the world, the management of canteens is not automated for small scale businesses. Due to the ongoing pandemic, such businesses are adversely affected. So to solve this problem “CANTEEN AUTOMATION” is useful. For this application, there are three types of users Admin (manager), chef and customers. In this application, people(customers) have to place the order online based on the category of items; they have to choose the required quantity and pay the total amount online. A chef will get all orders based on the different category with respect to the chef category. Chef update status of order as per preparation of the order. A manager manages chefs, items, orders and order details. The purpose of our canteen automation is to provide facilities to order online food & online payment. The scope of our project is that it can be provided with food without standing in a queue; which will also help in following the safety measures in this pandemic. 
