@@ -1,6 +1,6 @@
 ### **Wiki**
 
-* [Home](https://github.com/kavisha14/Canteen-Automation/wiki)
+* [Home](https://github.com/nikchopda/CanteenAutomation/wiki)
 
 ### **Canteen Automation**
 
