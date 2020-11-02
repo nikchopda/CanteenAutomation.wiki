@@ -1,5 +1,3 @@
-# Requirements
-
 ## Non-functional Requirements
 
 ### Safety: 
