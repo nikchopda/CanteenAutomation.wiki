@@ -11,7 +11,7 @@
 * [Python Installation](https://github.com/nikchopda/CanteenAutomation/wiki/Installation-of-Python)
 * [Django Installation](https://github.com/nikchopda/CanteenAutomation/wiki/Installation-of-Django)
 * [Setting Up PyCharm](https://github.com/nikchopda/CanteenAutomation/wiki/Setting-Up-PyCharm)
-* [Login Module](https://github.com/nikchopda/CanteenAutomation/wiki/Login-Module---Elaboration-Phase-I)
+* [Elaboration Phase 1](https://github.com/nikchopda/CanteenAutomation/wiki/Login-Module---Elaboration-Phase-I)
 * [Project SetUp](https://github.com/nikchopda/CanteenAutomation/wiki/Project-Set-Up)
 * [Project Methodology](https://github.com/nikchopda/CanteenAutomation/wiki/Project-Methodology)
 * [UML Diagrams](https://github.com/nikchopda/CanteenAutomation/wiki/UML-Diagrams)
