@@ -22,11 +22,11 @@
 
 * In our project - Canteen Automation, we will perform the security testing to - 
 
-* A password should be in alphanumeric format
+        - A password should be in alphanumeric format
 
-* Application or System should not allow invalid users
+        - Application or System should not allow invalid users
 
-* Check cookies and session time for application
+        - Check cookies and session time for application
 
 ### Volume Testing
 
