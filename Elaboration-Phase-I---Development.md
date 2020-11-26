@@ -1,4 +1,4 @@
-# Elaboration Phase I - Development
+# Login Module
 
 Login functionality for Chef, Client and Admin is developed.
 
