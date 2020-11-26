@@ -1,5 +1,7 @@
 ### Inception Report
 
+[Inception Report](https://github.com/nikchopda/CanteenAutomation/files/5603804/Project_InceptionReport_Group-15.pdf)
+
 [Project_InceptionReport_Group-15.pdf](https://github.com/nikchopda/CanteenAutomation/files/5603804/Project_InceptionReport_Group-15.pdf)
 
 ### Elaboration Phase 1 Report
