@@ -15,3 +15,4 @@
 * [Elaboration Phase 1](https://github.com/nikchopda/CanteenAutomation/wiki/Login-Module---Elaboration-Phase-I)
 * [Project Methodology](https://github.com/nikchopda/CanteenAutomation/wiki/Project-Methodology)
 * [UML Diagrams](https://github.com/nikchopda/CanteenAutomation/wiki/UML-Diagrams)
+* [Testing Methods](https://github.com/nikchopda/CanteenAutomation/wiki/Testing-Methods)
