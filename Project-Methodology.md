@@ -10,3 +10,6 @@ Furthermore, in phase two, we divided our requirements according to users, and i
 To develop this system, we created this automation system in python and used MySQL database to store information.
 We are hoping that after successful implementation of this system will solve many issues identified during the system analysis.
 
+
+
+
