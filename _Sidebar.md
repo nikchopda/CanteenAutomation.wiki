@@ -6,6 +6,13 @@
 
 * [Project Description](https://github.com/nikchopda/CanteenAutomation/wiki/About-Canteen-Automation)
 * [Requirements](https://github.com/nikchopda/CanteenAutomation/wiki/Requirements)
+* [Github Installation](https://github.com/nikchopda/CanteenAutomation/wiki/GitHub-Installation)
 * [Setting Up Xampp](https://github.com/nikchopda/CanteenAutomation/wiki/Setting-Up-Xampp)
+* [Python Installation](https://github.com/nikchopda/CanteenAutomation/wiki/Installation-of-Python)
+* [Django Installation](https://github.com/nikchopda/CanteenAutomation/wiki/Installation-of-Django)
 * [Setting Up PyCharm](https://github.com/nikchopda/CanteenAutomation/wiki/Setting-Up-PyCharm)
 * [Login Module](https://github.com/nikchopda/CanteenAutomation/wiki/Login-Module---Elaboration-Phase-I)
+* [Project SetUp](https://github.com/nikchopda/CanteenAutomation/wiki/Project-Set-Up)
+* [Project Methodology](https://github.com/nikchopda/CanteenAutomation/wiki/Project-Methodology)
+* [UML Diagrams](https://github.com/nikchopda/CanteenAutomation/wiki/UML-Diagrams)
+* [Reports](https://github.com/nikchopda/CanteenAutomation/wiki/Reports)
