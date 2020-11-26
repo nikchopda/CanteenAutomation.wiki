@@ -1,8 +1,8 @@
-## ER Diagrams
+## ER Diagram
 
 ![ERDiagram](https://user-images.githubusercontent.com/38070896/100361045-b09b0180-301f-11eb-8560-ec9a0528490b.png)
 
-## Use Case Diagrams
+## Use Case Diagram
 
 ![use-case](https://user-images.githubusercontent.com/38070896/100362004-df65a780-3020-11eb-8c34-e1fa9c186a63.png)
 
