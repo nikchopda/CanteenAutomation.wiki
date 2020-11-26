@@ -15,4 +15,3 @@
 * [Project SetUp](https://github.com/nikchopda/CanteenAutomation/wiki/Project-Set-Up)
 * [Project Methodology](https://github.com/nikchopda/CanteenAutomation/wiki/Project-Methodology)
 * [UML Diagrams](https://github.com/nikchopda/CanteenAutomation/wiki/UML-Diagrams)
-* [Reports](https://github.com/nikchopda/CanteenAutomation/wiki/Reports)
