@@ -5,7 +5,7 @@ Login functionality for Chef, Client and Admin is developed.
 ### Chef
 It allows chef to login to the portal
 * Front-end file: chef/templates/cheflogin.html
-* Code file: Chef/Views.py
+* Code file: chef/Views.py
 * Connection file: chef/urls.py
 
 ### Client
