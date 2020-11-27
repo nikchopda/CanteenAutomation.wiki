@@ -1,4 +1,4 @@
-# Login Module
+# Functionalities added in Phase I
 
 Login functionality for Chef, Client and Admin is developed.
 
