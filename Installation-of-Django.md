@@ -1,7 +1,6 @@
 1. Before installing Django, verify that python is already installed into your computer and PATH variable is set.
 
-   * Check if python is installed by using the following command in command prompt.
-       **-python –V*
+   * Check if python is installed by using the following command in command prompt:  -python –V
 
    * It should return the version of installed python. If not, install python and check again.
 
